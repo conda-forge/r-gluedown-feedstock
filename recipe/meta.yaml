@@ -3,7 +3,7 @@
 
 package:
   name: r-gluedown
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 09b131bb7f2e12ab3576ef9d88246b545cd7c27365a99956731d3c5568fdd242
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
